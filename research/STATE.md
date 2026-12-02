@@ -4,15 +4,15 @@ Auto-published by the box (`ops/publish.py`). Do not edit by hand —
 it is overwritten on every run. Cloud agents read this because they
 cannot reach the server or the database directly.
 
-Generated: 2026-12-02 22:24 UTC
+Generated: 2026-12-02 23:24 UTC
 
 ## Trading
 
 - **Status: HALTED**
 - Halt reason: H-001 refuted 2026-09-16 at 576 contracts, EV -$0.0462 vs +$0.02 threshold; pre-committed kill rule
-- Equity: $68.53 (+2.94 over 24h)
+- Equity: $66.19 (+0.06 over 24h)
 - Active slice gates: 0
-- Loop cadence: 60-99s over last 5 cycles
+- Loop cadence: 59-298s over last 5 cycles
 
 ## Hypothesis progress
 
@@ -31,7 +31,7 @@ within one tag; see `research/REGISTRY.md` for the kill rules.
 - ok `fill_drought` — halted on purpose - H-001 refuted 2026-09-16 at 576 contracts, E
 - ok `gate_ratchet` — n/a while halted
 - ok `horizon_ratchet` — all cutoffs <=900s
-- **FIRING** `book_staleness` — median book age 30326 ms (target <2000)
+- **FIRING** `book_staleness` — median book age 30359 ms (target <2000)
 - ok `pnl_breach` — n/a while halted
 
 ## Notes for a reviewing agent
