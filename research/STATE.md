@@ -4,7 +4,7 @@ Auto-published by the box (`ops/publish.py`). Do not edit by hand —
 it is overwritten on every run. Cloud agents read this because they
 cannot reach the server or the database directly.
 
-Generated: 2026-12-04 21:34 UTC
+Generated: 2026-12-04 22:34 UTC
 
 ## Trading
 
@@ -12,7 +12,7 @@ Generated: 2026-12-04 21:34 UTC
 - Halt reason: H-001 refuted 2026-09-16 at 576 contracts, EV -$0.0462 vs +$0.02 threshold; pre-committed kill rule
 - Equity: $67.67 (+67.67 over 24h)
 - Active slice gates: 0
-- Loop cadence: 562-2820s over last 5 cycles
+- Loop cadence: 991-2820s over last 5 cycles
 
 ## Hypothesis progress
 
